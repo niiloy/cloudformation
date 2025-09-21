@@ -1,0 +1,6 @@
+Description: "Demo template for S3 Bucket"
+Resources:
+  myS3bucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: kamrulchowdhurybuckets3sep212025
