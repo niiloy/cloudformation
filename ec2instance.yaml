@@ -1,0 +1,9 @@
+Description: Simple EC2 Instance Example
+
+Resources:
+  MyEC2Instance:
+    Type: AWS::EC2::Instance
+    Properties:
+      InstanceType: t3.micro
+      ImageId: ami-0360c520857e3138f
+
